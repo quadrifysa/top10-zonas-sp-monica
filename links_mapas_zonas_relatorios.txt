@@ -1,0 +1,5 @@
+INDEX GERAL	https://quadrifysa.github.io/mapasquadrify/mapas-gerados/mapas_zonas_relatorios_sp_monica/index.html
+2018	https://quadrifysa.github.io/mapasquadrify/mapas-gerados/mapas_zonas_relatorios_sp_monica/index_2018.html
+2020	https://quadrifysa.github.io/mapasquadrify/mapas-gerados/mapas_zonas_relatorios_sp_monica/index_2020.html
+2022	https://quadrifysa.github.io/mapasquadrify/mapas-gerados/mapas_zonas_relatorios_sp_monica/index_2022.html
+2024	https://quadrifysa.github.io/mapasquadrify/mapas-gerados/mapas_zonas_relatorios_sp_monica/index_2024.html

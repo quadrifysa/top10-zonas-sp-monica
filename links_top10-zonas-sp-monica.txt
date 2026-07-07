@@ -1,0 +1,5 @@
+index_2018.html	https://quadrifysa.github.io/top10-zonas-sp-monica/index_2018.html
+index_2020.html	https://quadrifysa.github.io/top10-zonas-sp-monica/index_2020.html
+index_2022.html	https://quadrifysa.github.io/top10-zonas-sp-monica/index_2022.html
+index_2024.html	https://quadrifysa.github.io/top10-zonas-sp-monica/index_2024.html
+index.html	https://quadrifysa.github.io/top10-zonas-sp-monica/index.html
